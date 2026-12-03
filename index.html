@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Pro — a free music studio for macOS, Windows and Linux</title>
+<meta name="description" content="Studio Pro is a free, open-source digital audio workstation for macOS, Windows and Linux: record, arrange, launch clips, mix and master, with VST3 and CLAP plug-ins and its own instruments and effects.">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- The app's menu bar. -->
+<header class="menubar">
+  <a class="brand" href="#top"><img src="img/icon.png" alt="" width="18" height="18">Studio Pro</a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#screens">Screens</a>
+    <a href="#download">Download</a>
+    <a href="https://github.com/TeamBrainStorm/studio-pro/blob/main/docs/USER_GUIDE.md">Guide</a>
+    <a href="https://github.com/TeamBrainStorm/studio-pro">GitHub</a>
+  </nav>
+  <span class="mode">Advanced</span>
+</header>
+
+<main id="top">
+
+<!-- The control bar: transport and the LCD. -->
+<section class="controlbar" aria-label="Studio Pro">
+  <div class="toggles">
+    <a class="btn on" href="#features">Features</a>
+    <a class="btn on" href="#screens">Screens</a>
+    <a class="btn" href="#download">Download</a>
+  </div>
+  <div class="transport" aria-hidden="true">
+    <span class="tbtn">&#9198;</span>
+    <span class="tbtn">&#9194;</span>
+    <span class="tbtn">&#9193;</span>
+    <span class="tbtn">&#9632;</span>
+    <span class="tbtn play">&#9654;</span>
+    <span class="tbtn rec">&#9679;</span>
+    <span class="tbtn cycle">&#10227;</span>
+  </div>
+  <div class="lcd">
+    <div class="lcd-cell"><b>1 1 1</b><small>BAR BEAT</small></div>
+    <div class="lcd-cell"><b id="lcd-version">v0.1.0</b><small>VERSION</small></div>
+    <div class="lcd-cell wide"><b>MIT</b><small>LICENSE</small></div>
+  </div>
+  <div class="meter" aria-hidden="true"><span>CPU</span><i></i></div>
+</section>
+
+<!-- Hero, as the Inspector + arrangement window. -->
+<section class="hero">
+  <div class="hero-text panel">
+    <p class="label">Region</p>
+    <h1>Make music on any computer.</h1>
+    <p class="lead">Studio Pro is a free digital audio workstation for <b>macOS, Windows and
+    Linux</b>. It has the layout Logic Pro and Ableton Live users already know (control bar,
+    Library, Inspector, tracks, mixer, piano roll and a clip-launching Session view) and is as
+    approachable as GarageBand for a first song, with full power one click away.</p>
+    <div class="cta">
+      <a class="btn big accent" id="primary-download" href="#download">Download Studio Pro</a>
+      <a class="btn big" href="https://github.com/TeamBrainStorm/studio-pro/blob/main/docs/USER_GUIDE.md">Read the guide</a>
+    </div>
+    <p class="fine" id="primary-note">Free and open source. Hosts VST3 and CLAP plug-ins, with
+    its own instruments and effects built in.</p>
+  </div>
+  <figure class="window">
+    <img src="img/arrangement.png" alt="Studio Pro's arrangement: tracks with drum, bass, chord and guitar regions, the Library and the Inspector" width="1600" height="960">
+  </figure>
+</section>
+
+<!-- Features, as tracks in the arrangement. -->
+<section id="features" class="arrangement" aria-labelledby="features-title">
+  <div class="ruler">
+    <h2 id="features-title">Features</h2>
+    <ol class="bars" aria-hidden="true"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li></ol>
+  </div>
+
+  <div class="lane" style="--c: 70,142,222">
+    <div class="header"><span class="name">Recording</span><span class="msr"><i>M</i><i>S</i><i class="r">R</i></span></div>
+    <div class="regions">
+      <article class="region"><h3>Audio and MIDI</h3><p>Count-in, input monitoring, punch in and out, and a new take on every cycle pass, gathered into take folders you comp by dragging.</p></article>
+      <article class="region"><h3>Capture</h3><p>Forgot to press Record? Capture turns what you just played into a region.</p></article>
+      <article class="region"><h3>Templates</h3><p>Songwriter, Beat Maker, Podcast and Band Recording open armed and ready to record.</p></article>
+    </div>
+  </div>
+
+  <div class="lane" style="--c: 230,190,60">
+    <div class="header"><span class="name">Arrange</span><span class="msr"><i>M</i><i>S</i><i>R</i></span></div>
+    <div class="regions">
+      <article class="region"><h3>Regions and automation</h3><p>Move, trim, split, fade and loop regions; straight or curved automation, and clip envelopes inside a region.</p></article>
+      <article class="region"><h3>Audio that follows the tempo</h3><p>Five warp modes, warp markers, Smart Tempo and key detection keep loops and recordings on the beat.</p></article>
+      <article class="region"><h3>Sections</h3><p>Move, copy or delete a whole verse or chorus on every track at once.</p></article>
+    </div>
+  </div>
+
+  <div class="lane" style="--c: 90,190,100">
+    <div class="header"><span class="name">Editors</span><span class="msr"><i>M</i><i>S</i><i>R</i></span></div>
+    <div class="regions">
+      <article class="region"><h3>Piano Roll</h3><p>Velocity, each note's pitch bend, slide and pressure (MPE), several regions at once, and quantize with feel.</p></article>
+      <article class="region"><h3>Step Sequencer</h3><p>Program drums and patterns step by step, with chord progressions and a beat generator.</p></article>
+      <article class="region"><h3>Audio Editor</h3><p>Warp markers, clip envelopes, and the Stem Splitter to pull vocals, drums and bass apart.</p></article>
+    </div>
+  </div>
+
+  <div class="lane" style="--c: 236,128,60">
+    <div class="header"><span class="name">Session</span><span class="msr"><i>M</i><i>S</i><i>R</i></span></div>
+    <div class="regions">
+      <article class="region"><h3>Clip launching</h3><p>A Session grid of clips and scenes with launch modes, follow actions and legato, recorded into the arrangement if you like.</p></article>
+      <article class="region"><h3>Ableton Push 2</h3><p>Play from the pads, launch clips and scenes, mix and turn device knobs.</p></article>
+      <article class="region"><h3>Ableton Link</h3><p>Share tempo, beats and start and stop with Link apps on the network.</p></article>
+    </div>
+  </div>
+
+  <div class="lane" style="--c: 160,110,220">
+    <div class="header"><span class="name">Instruments</span><span class="msr"><i>M</i><i>S</i><i>R</i></span></div>
+    <div class="regions">
+      <article class="region"><h3>Built in</h3><p>Piano, Electric Piano, subtractive, FM and wavetable synths, a sampler and a drum machine, with presets.</p></article>
+      <article class="region"><h3>Racks and modulators</h3><p>Layer and split devices in racks; LFOs, envelope followers and shapers move any control.</p></article>
+      <article class="region"><h3>MIDI effects</h3><p>Arpeggiator, Chord Trigger, scales, tunings and more in front of any instrument.</p></article>
+    </div>
+  </div>
+
+  <div class="lane" style="--c: 220,80,90">
+    <div class="header"><span class="name">Mix</span><span class="msr"><i>M</i><i>S</i><i>R</i></span></div>
+    <div class="regions">
+      <article class="region"><h3>Mixer</h3><p>Sends, groups, an A/B crossfader, channel strip presets, loudness meters and track freeze.</p></article>
+      <article class="region"><h3>Effects</h3><p>EQs, compressors, reverbs, delays, saturation, pitch correction and dozens more, with Smart Controls.</p></article>
+      <article class="region"><h3>Mastering Assistant</h3><p>A finished, loud and balanced master in one step, then export to WAV or FLAC.</p></article>
+    </div>
+  </div>
+
+  <div class="lane" style="--c: 60,190,200">
+    <div class="header"><span class="name">Plug-ins</span><span class="msr"><i>M</i><i>S</i><i>R</i></span></div>
+    <div class="regions">
+      <article class="region"><h3>VST3 and CLAP</h3><p>Hosts your third-party instruments and effects, with their own windows.</p></article>
+      <article class="region"><h3>Crash protection</h3><p>Each plug-in runs on its own, so one that crashes can't take your song with it.</p></article>
+      <article class="region"><h3>Hardware</h3><p>Audio interfaces, MIDI keyboards, MPE controllers, Mackie Control surfaces and MIDI clock.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- Screens, with the app's segmented buttons. -->
+<section id="screens" class="screens" aria-labelledby="screens-title">
+  <div class="screens-bar">
+    <h2 id="screens-title">Screens</h2>
+    <div class="segmented" role="tablist" aria-label="Screens">
+      <button role="tab" aria-selected="true" data-img="arrangement" data-alt="The arrangement">Arrangement</button>
+      <button role="tab" aria-selected="false" data-img="mixer" data-alt="The mixer">Mixer</button>
+      <button role="tab" aria-selected="false" data-img="piano-roll" data-alt="The Piano Roll">Piano Roll</button>
+      <button role="tab" aria-selected="false" data-img="session-view" data-alt="The Session view">Session</button>
+      <button role="tab" aria-selected="false" data-img="step-sequencer" data-alt="The Step Sequencer">Step Sequencer</button>
+      <button role="tab" aria-selected="false" data-img="smart-controls-and-plugin" data-alt="Smart Controls and a plug-in window">Smart Controls</button>
+      <button role="tab" aria-selected="false" data-img="start-screen" data-alt="The start screen with templates">Start</button>
+      <button role="tab" aria-selected="false" data-img="light-theme" data-alt="The light theme">Light theme</button>
+    </div>
+  </div>
+  <figure class="window">
+    <img id="screen" src="img/arrangement.png" alt="The arrangement" width="1600" height="960" loading="lazy">
+  </figure>
+</section>
+
+<!-- Download, as three plug-in windows. -->
+<section id="download" class="download" aria-labelledby="download-title">
+  <h2 id="download-title">Download <span class="version" id="dl-version"></span></h2>
+  <div class="plugins">
+    <article class="plugin" data-os="mac">
+      <div class="titlebar"><span class="dot"></span>macOS</div>
+      <div class="body">
+        <p class="req">macOS 11 or later, Apple silicon</p>
+        <a class="btn big accent" data-file="StudioPro-macOS.dmg" href="downloads/StudioPro-macOS.dmg">Download for Mac (.dmg)</a>
+        <details>
+          <summary>First time opening it</summary>
+          <p>Open the DMG and drag Studio Pro into Applications. The app isn't notarized by Apple
+          yet, so the first time macOS says it can't check it: click <b>Done</b>, then
+          <b>System Settings &rsaquo; Privacy &amp; Security &rsaquo; Open Anyway</b>.</p>
+        </details>
+      </div>
+    </article>
+    <article class="plugin" data-os="win">
+      <div class="titlebar"><span class="dot"></span>Windows</div>
+      <div class="body">
+        <p class="req">Windows 10 or 11, 64-bit</p>
+        <a class="btn big accent" data-file="StudioPro-Windows.zip" href="downloads/StudioPro-Windows.zip">Download for Windows (.zip)</a>
+        <details>
+          <summary>Opening it</summary>
+          <p>Unzip the folder anywhere and open <b>Studio Pro.exe</b>; there's nothing to
+          install. It isn't code-signed yet, so SmartScreen may stop it: click <b>More
+          info &rsaquo; Run anyway</b>. It needs the Microsoft Visual C++ runtime, which most
+          PCs already have.</p>
+        </details>
+      </div>
+    </article>
+    <article class="plugin" data-os="linux">
+      <div class="titlebar"><span class="dot"></span>Linux</div>
+      <div class="body">
+        <p class="req">x86-64, X11 or Wayland, ALSA, PipeWire or JACK</p>
+        <a class="btn big accent" data-file="StudioPro-Linux.AppImage" href="downloads/StudioPro-Linux.AppImage">Download AppImage</a>
+        <a class="btn" data-file="StudioPro-Linux.deb" href="downloads/StudioPro-Linux.deb">.deb package</a>
+        <details>
+          <summary>Running the AppImage</summary>
+          <p>Make it executable (<code>chmod +x StudioPro-Linux.AppImage</code>) and open it.
+          The .deb installs it with your package manager.</p>
+        </details>
+      </div>
+    </article>
+  </div>
+  <p class="fine">Any audio interface your computer supports works (CoreAudio, WASAPI, ASIO,
+  ALSA or JACK). Studio Pro is <a href="https://github.com/TeamBrainStorm/studio-pro/blob/main/LICENSE">MIT licensed</a>.</p>
+  <p class="fine missing" id="dl-missing" hidden>Some downloads aren't available yet; they
+  appear here as soon as the next release is built.</p>
+</section>
+
+</main>
+
+<footer class="statusbar">
+  <span>Studio Pro &middot; MIT license</span>
+  <span><a href="https://github.com/TeamBrainStorm/studio-pro/blob/main/THIRD_PARTY_LICENSES.md">Third-party licenses</a></span>
+  <span>VST is a trademark of Steinberg Media Technologies GmbH.</span>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
