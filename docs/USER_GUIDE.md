@@ -19,6 +19,11 @@ for any command by name.
 
 ### Opening it the first time on a Mac
 
+There are two Mac downloads: one for Macs with **Apple silicon** (M1 and later) and one for
+**Intel** Macs. To check, choose **Apple menu > About This Mac**: a Mac with Apple silicon shows a
+**Chip** (such as Apple M2), an Intel Mac a **Processor** (Intel). The Apple silicon one also
+runs faster on an Apple silicon Mac than the Intel one would under Rosetta.
+
 Open the `.dmg` and drag **Studio Pro** into **Applications**. The app isn't notarized by Apple,
 so the first time you open it macOS says it can't check it. Click **Done**, open
 **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. After that it
@@ -1636,7 +1641,8 @@ the song sounds the same until you start changing the stems. Undo removes the st
 To split just one part, right-click a single audio region and choose **Split into Stems**:
 only that region is separated, and only it is muted.
 
-The separation runs on your computer with an AI model (HT-Demucs). The first time, Studio Pro
+The separation runs on your computer with an AI model (HT-Demucs). It isn't available on Intel
+Macs, where the AI library it runs on doesn't exist; there Studio Pro says so instead. The first time, Studio Pro
 asks to download the model (166 MB); after that it works offline. Only the part of each file
 your regions play is processed, at about a sixth of real time on a recent Mac (a 3-minute song
 in about 30 seconds). Long recordings are processed in pieces, but the model itself needs about

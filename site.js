@@ -21,9 +21,11 @@
       card.classList.add('yours');
       card.parentNode.insertBefore(card, card.parentNode.firstChild);
       var primary = document.getElementById('primary-download');
-      var main = card.querySelector('.btn.accent');
+      var main = card.querySelectorAll('.btn.accent');
       primary.textContent = 'Download for ' + names[os];
-      primary.href = main.getAttribute('href');
+      // One download goes straight to the file; a Mac has two (Apple silicon, Intel), so the
+      // button goes to the Mac panel to choose.
+      primary.href = main.length === 1 ? main[0].getAttribute('href') : '#download';
     }
   }
 
