@@ -196,7 +196,21 @@ doesn't.
 - **Control bar** (top): play, stop, record, go to start, cycle, metronome, count-in, the
   position display (bars/beats and time), tempo, time signature, CPU meter and master volume.
 - **Library** (left, <kbd>Y</kbd>): sounds and loops, instruments, effects, plug-ins and your
-  files. Type in the search field (<kbd>Ctrl+F</kbd>) to filter.
+  files. Type in the search field (<kbd>Ctrl+F</kbd>) to filter by name or tag.
+  - **Tags** say what a sound is (Bass, Keys, Pad, Drums…), what it's like (Bright, Dark,
+    Warm…) and what an effect does (Reverb, Delay, Dynamics…). Click **⏵ Tags** under the
+    tabs and pick tags to see only what has all of them; **Clear** shows everything again.
+    Right-click anything > **Edit Tags…** to give it different tags or your own (type one in
+    **New tag** and click **Add**: it appears under **My Tags**). **Studio Pro's Tags** in
+    that window goes back to the ones it came with.
+  - **Collections** are the seven coloured dots next to **Tags**: right-click anything (an
+    instrument, preset, effect, plug-in, loop, channel strip or file) > **Collections** to put
+    it in one, for example your favourite basses in **Favorites** and the effects you use on
+    vocals in **Blue**. Click a dot to see everything in that collection together, from every
+    tab; click it again or **Show All** to go back. Things in a collection show its dot after
+    their name. Right-click a dot to rename the collection.
+  - Tags and collections are yours, not a song's: they are kept with Studio Pro's settings and
+    are there in every song.
   In **Files**, right-click a sound > **Find Similar Sounds** to list the sounds in that folder
   (and the folders inside it) that sound most like it, nearest first: another kick for a
   kick, a softer snare for a snare. **Clear** takes the list away.
@@ -219,6 +233,9 @@ button at the right end of the menu bar. Nothing you made is lost when you switc
 - **Quick Help** (<kbd>Ctrl+Shift+H</kbd>) shows a longer explanation of whatever is under the
   mouse.
 - Error messages tell you what happened and what to do next.
+- **Help > Check for Updates** asks the Studio Pro website whether a newer version is out and,
+  if so, opens the download page. Install the new version over the old one: your songs and
+  settings stay. Studio Pro only checks when you choose this.
 
 ---
 
@@ -284,6 +301,24 @@ restarted) is left out.
 ![Step Sequencer](screenshots/step-sequencer.png)
 
 You can also drag a ready-made loop from **Sounds & Loops** in the Library onto a track.
+
+### Studio Pro's sounds and loops
+
+The Library's **Sounds & Loops** tab has a starter library made with Studio Pro's own
+instruments and effects:
+
+- **Sounds**: 36 ready-made sounds, each an instrument with its effects: drum kits for house,
+  hip hop, trap, rock, funk, pop and lo-fi, basses (sub, acid, wobble, FM, upright), keys and
+  organ, pads and strings, leads, brass, plucks, mallets, bells and guitars. Double-click one
+  to put it on the selected instrument track (its instrument and effects replace the track's),
+  or to make a new track of it; or drag it onto a track or onto empty space.
+- **MIDI Loops**: drum grooves in each style (with and without a fill), chord parts and bass
+  lines, each with a sound that suits it. Drag a loop onto empty space and it arrives on a new
+  track with that sound, ready to play; onto an instrument track, it just adds the notes, to
+  play with the sound already there.
+
+To find a style, click **⏵ Tags** and pick one under **Styles** (House, Hip Hop, Trap, Funk…;
+**Lo-fi** is under **Character**): its kits, sounds and loops are listed together.
 
 ### Edit what you recorded
 
@@ -1531,7 +1566,13 @@ Each channel strip has, from top to bottom:
 - **Inserts** — effects processed in order. Drag an effect up or down to reorder it, or onto
   another channel to move it.
 - **Sends** (Advanced mode) — send part of the signal to an aux bus, for example a shared reverb.
-- **Pan** — position in the stereo field.
+- **Pan** — position in the stereo field. Right-click it and choose **Split Stereo Pan Mode**
+  for two pan controls instead, one for the left channel and one for the right: narrow a wide
+  stereo recording, move it to one side while keeping some width, or swap its sides. They
+  start hard left and hard right, which sounds just like the pan in the centre; double-click
+  one to put it back there. Choose **Split Stereo Pan Mode** again for the single pan as it
+  was. Pan automation and control surfaces move the single pan, so they have no effect while
+  Split Stereo is on.
 - **Fader** — volume in dB. Double-click to reset to 0 dB.
 - **Meter** — peak and average level. The strip at the top turns red when the channel clips.
 - **Mute (M)**, **Solo (S)** and **Record (R)** buttons.
@@ -1720,6 +1761,7 @@ files onto the tracks area.
 - **Navigate**: <kbd>,</kbd> and <kbd>.</kbd> move one bar; <kbd>Enter</kbd> goes to the start.
 - **Change any shortcut** in **Help > Key Commands** (<kbd>Ctrl+Alt+K</kbd>). See the README for
   details.
-- **Bigger or smaller UI**: **View > UI Scale** (75 % to 200 %). **View > Toggle light / dark theme**
-  switches between the two themes.
+- **Bigger or smaller UI**: **View > UI Scale** (75 % to 200 %). At large sizes a menu that is
+  taller than the window scrolls: use the scroll wheel or trackpad, or drag its scroll bar.
+  **View > Toggle light / dark theme** switches between the two themes.
 - **Panic**: if a note keeps hanging, **Transport > Panic** silences all notes.

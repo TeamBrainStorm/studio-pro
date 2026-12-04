@@ -1,0 +1,34 @@
+# What's new in Studio Pro
+
+## 0.2.0
+
+- **A starter sound library.** The Library's Sounds & Loops tab has 36 ready-made sounds (drum
+  kits for seven styles, basses, keys and organ, pads and strings, leads, brass, plucks,
+  mallets, bells and guitars, each an instrument with its effects) and 40 MIDI loops: grooves,
+  chord parts and bass lines. Drag a loop onto empty space and it arrives on a new track with a
+  sound that suits it.
+- **Tags and collections in the Library.** Everything is tagged with what it is and what it's
+  like (Bass, Pad, Dark, House, Reverb…): pick tags to see only what has them, or search them.
+  Give anything your own tags, and gather favourites from every tab in seven coloured
+  collections.
+- **Split Stereo panning.** Right-click a channel's pan for a pan for each of its left and right
+  channels: narrow a wide recording, move it to one side, or swap its sides.
+
+## 0.1.1
+
+- **Menus fit the window at any UI scale.** At large sizes (View > UI Scale, up to 200 %) a menu
+  taller than the window used to run off the bottom, so its last items, UI Scale itself among
+  them, couldn't be reached. Long menus now stay inside the window and scroll.
+- **Help > Check for Updates** asks the Studio Pro website whether a newer version is out and
+  opens the download page if so. It only checks when you choose it and sends nothing about you.
+- **Installers for Windows and Linux.** Windows gets a setup program (.exe) and an .msi as well
+  as the portable .zip; Linux gets an AppImage and a .deb.
+- The website has a page of what's new in each version (this one).
+
+## 0.1.0
+
+The first public release, for macOS (Apple silicon and Intel) and Windows: recording,
+arranging, the Session view for launching clips, mixing and mastering, the Piano Roll and Step
+Sequencer, Studio Pro's own instruments and effects, VST3 and CLAP plug-ins (each in its own
+crash-protected process), MIDI keyboards, MPE, Ableton Link, Mackie Control and Ableton Push 2
+control surfaces, and the AI Stem Splitter (Apple silicon, Windows and Linux).

@@ -43,7 +43,7 @@
   </div>
   <div class="lcd">
     <div class="lcd-cell"><b>1 1 1</b><small>BAR BEAT</small></div>
-    <div class="lcd-cell"><b id="lcd-version">v0.1.0</b><small>VERSION</small></div>
+    <div class="lcd-cell"><b id="lcd-version">v0.2.0</b><small>VERSION</small></div>
     <div class="lcd-cell wide"><b>MIT</b><small>LICENSE</small></div>
   </div>
   <div class="meter" aria-hidden="true"><span>CPU</span><i></i></div>
@@ -189,13 +189,15 @@
       <div class="titlebar"><span class="dot"></span>Windows</div>
       <div class="body">
         <p class="req">Windows 10 or 11, 64-bit</p>
-        <a class="btn big accent" data-file="StudioPro-Windows.zip" href="downloads/StudioPro-Windows.zip">Download for Windows (.zip)</a>
+        <a class="btn big accent" data-file="StudioPro-Windows-Setup.exe" href="downloads/StudioPro-Windows-Setup.exe">Download for Windows (.exe)</a>
+        <a class="btn" data-file="StudioPro-Windows.msi" href="downloads/StudioPro-Windows.msi">.msi installer</a>
+        <a class="btn" data-file="StudioPro-Windows.zip" href="downloads/StudioPro-Windows.zip">Portable (.zip)</a>
         <details>
-          <summary>Opening it</summary>
-          <p>Unzip the folder anywhere and open <b>Studio Pro.exe</b>; there's nothing to
-          install. It isn't code-signed yet, so SmartScreen may stop it: click <b>More
+          <summary>If Windows warns you</summary>
+          <p>The installer isn't code-signed yet, so SmartScreen may stop it: click <b>More
           info &rsaquo; Run anyway</b>. It needs the Microsoft Visual C++ runtime, which most
-          PCs already have.</p>
+          PCs already have. The portable .zip needs no installing: unzip it anywhere and open
+          <b>Studio Pro.exe</b>.</p>
         </details>
       </div>
     </article>
@@ -214,7 +216,8 @@
     </article>
   </div>
   <p class="fine">Any audio interface your computer supports works (CoreAudio, WASAPI, ASIO,
-  ALSA or JACK). Studio Pro is <a href="https://github.com/TeamBrainStorm/studio-pro/blob/main/LICENSE">MIT licensed</a>.</p>
+  ALSA or JACK). Studio Pro is <a href="https://github.com/TeamBrainStorm/studio-pro/blob/main/LICENSE">MIT licensed</a>.
+  <a href="https://github.com/TeamBrainStorm/studio-pro/blob/main/CHANGELOG.md">What's new</a> in each version.</p>
   <p class="fine missing" id="dl-missing" hidden>Some downloads aren't available yet; they
   appear here as soon as the next release is built.</p>
 </section>
