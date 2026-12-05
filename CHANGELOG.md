@@ -1,5 +1,11 @@
 # What's new in Studio Pro
 
+## 0.2.1
+
+- **No more crash on Macs without a microphone.** On a Mac with no audio input (a Mac mini or
+  Mac Studio with nothing plugged in, for example), making an audio track closed Studio Pro.
+  Now it says no audio input was found; connect a microphone or audio interface to record.
+
 ## 0.2.0
 
 - **A starter sound library.** The Library's Sounds & Loops tab has 36 ready-made sounds (drum
