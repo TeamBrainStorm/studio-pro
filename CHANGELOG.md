@@ -1,5 +1,13 @@
 # What's new in Studio Pro
 
+## 0.2.3
+
+- **Automate Split Stereo.** With Split Stereo panning on, a track's automation lanes offer
+  Left Pan and Right Pan, and both can be learned by a MIDI controller.
+- **Control surfaces and Split Stereo.** A Mackie Control or Push 2 pan knob moves both
+  channels together, keeping the stereo width; pushing the knob centres them.
+- Downloads now come from Studio Pro's releases on GitHub.
+
 ## 0.2.2
 
 - **Plug-ins with several outputs work.** Synths with more than one output, such as Serum 2,

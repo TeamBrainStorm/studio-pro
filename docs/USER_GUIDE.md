@@ -1571,8 +1571,9 @@ Each channel strip has, from top to bottom:
   stereo recording, move it to one side while keeping some width, or swap its sides. They
   start hard left and hard right, which sounds just like the pan in the centre; double-click
   one to put it back there. Choose **Split Stereo Pan Mode** again for the single pan as it
-  was. Pan automation and control surfaces move the single pan, so they have no effect while
-  Split Stereo is on.
+  was. While it's on, a track's automation lanes offer **Left Pan** and **Right Pan**, and a
+  control surface's pan knob (Mackie Control, Push 2) moves both channels together, keeping
+  the width; pushing the knob centres them.
 - **Fader** — volume in dB. Double-click to reset to 0 dB.
 - **Meter** — peak and average level. The strip at the top turns red when the channel clips.
 - **Mute (M)**, **Solo (S)** and **Record (R)** buttons.
