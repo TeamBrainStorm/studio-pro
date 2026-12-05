@@ -1,5 +1,13 @@
 # What's new in Studio Pro
 
+## 0.2.2
+
+- **Plug-ins with several outputs work.** Synths with more than one output, such as Serum 2,
+  crashed as soon as they played (crash protection kept Studio Pro running and switched them
+  off). Studio Pro now gives a plug-in somewhere to send every output it has; you hear its main
+  output.
+- **On Windows, a plug-in that crashes is noticed at once**, with no "stopped working" box.
+
 ## 0.2.1
 
 - **No more crash on Macs without a microphone.** On a Mac with no audio input (a Mac mini or
