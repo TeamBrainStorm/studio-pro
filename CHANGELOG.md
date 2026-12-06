@@ -1,5 +1,19 @@
 # What's new in Studio Pro
 
+## 0.2.4
+
+- **Strings, a new instrument.** A modelled string you can bow, strike with a hammer or
+  pluck, heard through a violin, cello, guitar or piano body. Bow pressure, speed and attack
+  shape bowed notes that swell and sustain; vibrato comes in after the note starts (the mod
+  wheel adds more). Presets include Violin, Cello, Double Bass, Slow Strings, Pizzicato,
+  Dulcimer and Harpsichord, and the Library has Solo Violin, Warm Cello and Pizzicato Strings
+  sounds.
+- **Audio loops, drum hits and one-shots.** The first time you open the Library's Sounds &
+  Loops tab, Studio Pro records 184 samples from its own sounds: every MIDI loop as audio
+  (it follows your song's tempo), every drum of each kit, and a note of each sound. Slice
+  them, warp them, or drag them onto the Sampler or a Drum Rack pad; audio files from the
+  Library can now be dropped there.
+
 ## 0.2.3
 
 - **Automate Split Stereo.** With Split Stereo panning on, a track's automation lanes offer

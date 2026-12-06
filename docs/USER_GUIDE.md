@@ -307,15 +307,23 @@ You can also drag a ready-made loop from **Sounds & Loops** in the Library onto 
 The Library's **Sounds & Loops** tab has a starter library made with Studio Pro's own
 instruments and effects:
 
-- **Sounds**: 36 ready-made sounds, each an instrument with its effects: drum kits for house,
+- **Sounds**: 39 ready-made sounds, each an instrument with its effects: drum kits for house,
   hip hop, trap, rock, funk, pop and lo-fi, basses (sub, acid, wobble, FM, upright), keys and
-  organ, pads and strings, leads, brass, plucks, mallets, bells and guitars. Double-click one
+  organ, pads and strings, leads, brass, plucks, mallets, bells, guitars, and a solo violin, a
+  cello and pizzicato strings. Double-click one
   to put it on the selected instrument track (its instrument and effects replace the track's),
   or to make a new track of it; or drag it onto a track or onto empty space.
 - **MIDI Loops**: drum grooves in each style (with and without a fill), chord parts and bass
   lines, each with a sound that suits it. Drag a loop onto empty space and it arrives on a new
   track with that sound, ready to play; onto an instrument track, it just adds the notes, to
   play with the sound already there.
+- **Audio Loops**, **Drum Hits** and **One-Shots**: the same loops as audio, every drum of
+  each drum kit, and one note (C3) of each other sound, as WAV files. Studio Pro records them
+  from its own sounds the first time you open the tab (it takes a few seconds and about 80 MB
+  in its data folder; the tab shows how far it has got). Click one to hear it. Drag a loop
+  onto a track or empty space: its tempo is in its name, so it follows your song's tempo, and
+  you can slice it or change its warp mode like any audio. Drag a drum hit onto a **Drum
+  Rack** pad, or a one-shot onto the **Sampler**, to play it from the keyboard.
 
 To find a style, click **⏵ Tags** and pick one under **Styles** (House, Hip Hop, Trap, Funk…;
 **Lo-fi** is under **Character**): its kits, sounds and loops are listed together.
@@ -564,7 +572,7 @@ marker. To jump to a bar, press <kbd>/</kbd> (**Transport > Go to Position…**)
 
 Studio Pro normally tunes every note in twelve equal steps to the octave with A4 at 440 Hz.
 **Edit > Tuning** plays the whole song in another tuning; the built-in pitched instruments
-(piano, synths, plucked string, mallet, sampler, granulator) follow it:
+(piano, synths, plucked string, mallet, strings, sampler, granulator) follow it:
 
 - **Just Intonation** (pure thirds and fifths: chords ring without beating, best in one key),
   **Pythagorean** (pure fifths), **Quarter-Comma Meantone** and **Werckmeister III** (tunings
@@ -842,7 +850,7 @@ MIDI one off. Both are saved with the song.
 
 Studio Pro includes everything you need for a complete song:
 
-- **Instruments**: Piano, Electric Piano, Subtractive Synth, FM Synth, Wavetable, Meld, Plucked String, Mallet, Sampler (drag your own sample files onto
+- **Instruments**: Piano, Electric Piano, Subtractive Synth, FM Synth, Wavetable, Meld, Plucked String, Mallet, Strings (bowed, hammered or plucked), Sampler (drag your own sample files onto
   it), Granulator (drop a sound on it), a 16-pad Drum Machine and a 16-pad Drum Rack (drop your own
   samples on its pads).
 - **Effects**: Channel EQ, EQ Three, Compressor, Glue Compressor, Multiband Compressor, Drum Buss, Limiter, Color Limiter, Noise Gate, Transient Shaper, Re-Enveloper, Reverb, Shimmer Reverb, Hybrid Reverb, Delay
@@ -1209,7 +1217,8 @@ reports the difference. Racks don't hold plug-ins or other racks.
 
 The **Drum Rack** is a 16-pad drum instrument for your own samples. Drop an audio file on a
 pad in its window to make that pad play it (drop several and they fill the pads after it),
-or select a pad and use **Choose Sound…**. Pads you haven't filled play the Drum Machine's
+or select a pad and use **Choose Sound…**. Drum hits from the Library's **Sounds & Loops**
+tab (under **Drum Hits**) can be dragged straight onto a pad. Pads you haven't filled play the Drum Machine's
 built-in kit, so a beat plays from the start. Pads are on the same notes as the Drum
 Machine (C1 to D#2), so beats move between the two. Click a pad to hear it and edit it:
 **Level**, **Pan**, **Tune**, **Decay** (fades the sound out over that time; all the way
@@ -1233,6 +1242,31 @@ string) tuned to the note. **Hardness** is the mallet (soft and round, or a brig
 **Release** damps a note when you let go (turn it all the way up to let notes ring on). Try
 **Marimba**, **Vibraphone**, **Glockenspiel**, **Steel Drum**, **Kalimba**, **Tubular
 Bells**, **Wood Block** or **Gong**.
+
+### Strings
+
+**Strings** is a string played with a bow, a hammer or a plectrum, made by physical modelling:
+each note is a string tuned to the note, heard through an instrument **Body** (**Violin**,
+**Cello**, **Guitar**, **Piano** or **None**; **Body Amount** is how much). Choose how it is
+played with **Exciter**:
+
+- **Bow** keeps the note sounding for as long as you hold the key, as a violin does.
+  **Pressure** is how hard the bow presses (light: airy and thin; heavy: gritty), **Bow
+  Speed** how fast it moves (louder), and **Attack** how long the bow takes to get going
+  (turn it up for slow, swelling notes).
+- **Hammer** (a dulcimer) and **Plectrum** (pizzicato, a harpsichord) set the string ringing
+  once. **Hardness** is the hammer or plectrum: soft and round, or bright.
+
+**Position** is where along the string it is played: near the bridge sounds thin and bright,
+towards the middle round and soft. **Damping** makes the higher overtones die away sooner (a
+darker sound), **Decay** is how long the string rings once it's left alone, and **Stiffness**
+stretches the overtones apart as a piano's thick strings do (a metallic edge). **Vibrato**
+sways the pitch at **Vibrato Rate**, coming in just after the note starts; the mod wheel adds
+more, and the pitch-bend wheel bends up to two semitones. **Release** damps the string when
+you let go (turn it all the way up to let notes ring on). Play harder to bow faster or strike
+harder. Try **Violin**, **Fiddle**, **Cello**, **Double Bass**, **Slow Strings**,
+**Pizzicato**, **Dulcimer** or **Harpsichord**, or the **Solo Violin**, **Warm Cello** and
+**Pizzicato Strings** sounds in **Sounds & Loops**.
 
 ### Tame harsh "s" sounds (De-esser)
 
