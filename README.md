@@ -5,6 +5,8 @@ The website for Studio Pro, a free digital audio workstation for macOS, Windows 
 
 - Downloads: [the latest release](https://github.com/TeamBrainStorm/studio-pro/releases/latest)
 - What's new: [CHANGELOG.md](CHANGELOG.md)
+- Every command and its shortcut: [Key Commands](https://teambrainstorm.github.io/studio-pro/commands.html)
+- Found a bug or have an idea? [Report an issue](https://teambrainstorm.github.io/studio-pro/report.html)
 - User guide: [docs/USER_GUIDE.md](docs/USER_GUIDE.md)
 - License: [MIT](LICENSE) · [Third-party licenses](THIRD_PARTY_LICENSES.md)
 

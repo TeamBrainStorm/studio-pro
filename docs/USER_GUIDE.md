@@ -236,6 +236,12 @@ button at the right end of the menu bar. Nothing you made is lost when you switc
 - **Help > Check for Updates** asks the Studio Pro website whether a newer version is out and,
   if so, opens the download page. Install the new version over the old one: your songs and
   settings stay. Studio Pro only checks when you choose this.
+- Every command and its shortcut is listed, with a search box, on the website's
+  [Key Commands](https://teambrainstorm.github.io/studio-pro/commands.html) page.
+- To report a bug, suggest an idea or ask a question, use
+  [Report an Issue](https://teambrainstorm.github.io/studio-pro/report.html) on the website.
+  It opens your report on Studio Pro's GitHub page, ready for you to check and submit (you need
+  a free GitHub account).
 
 ---
 
