@@ -275,6 +275,23 @@ collect in a take folder (see below).
 **Fix one part:** set **Punch In** and **Punch Out** points (right-click the ruler) and turn on
 punch recording. Studio Pro plays before and after the punch range and only records inside it.
 
+### Record another track or the whole mix (resampling)
+
+An audio track can record from inside the song instead of from your interface. In its
+Inspector, open **Input** and choose:
+
+- **From** a track's name: that track's sound after its instrument and effects, before its
+  fader, pan and mute. Record a synth while you play with its knobs, a drum bus, or a return's
+  reverb, then edit it as audio.
+- **Resampling**: everything you hear from the master, after its effects and volume, without
+  the metronome. Record a performance in the Session view, a live filter sweep, or the song
+  through a master chain, onto a track of its own.
+
+Arm the track and record as usual (<kbd>R</kbd>, or right-click a Session slot and **Record into
+Slot**). The recording lines up exactly with the song, even through plug-ins that add delay.
+The recording track doesn't play its input while it records (you already hear the source), so
+nothing feeds back, and it needs no audio interface input. A track can't record itself.
+
 ### Record several takes and keep the best (take folders)
 
 Turn on the cycle (the yellow bar in the ruler) around the part you want to sing or play, and
@@ -523,6 +540,16 @@ trimming and fades, and the warp markers of audio that follows the tempo (see be
 new audio track right below, with the same fader, pan and sends, and mutes what it bounced.
 Use it to commit to a sound, to edit a synth part as audio (Reverse, Crossfade…), or to free
 up processing for good.
+
+On an **aux track** (a bus), **Bounce in Place** renders everything playing into it (through
+its outputs, sends and other buses) with the bus's own effects, before its fader, onto a new
+audio track with the bus's fader, pan and sends, and mutes the bus: one stem for a drum bus or
+a reverb return.
+
+**Bounce and Replace** (right-click a track's header) turns the track itself into an audio
+track playing its render: it keeps its name, fader, pan, sends, output and group, and loses
+its instrument, effects, notes and MIDI clips. Undo brings them back. Aux tracks can't be
+replaced, because other tracks still play into them; bounce them to a new track instead.
 
 ### Tune your instrument
 

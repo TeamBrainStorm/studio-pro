@@ -1,5 +1,16 @@
 # What's new in Studio Pro
 
+## 0.2.6
+
+- **Record another track, or the whole mix (resampling).** An audio track's **Input** menu now
+  lists **Resampling** (everything you hear from the master) and every other track (its sound
+  after its instrument and effects). Arm it and record as usual, in the arrangement or into a
+  Session clip: the recording lines up exactly with the song, and needs no audio interface.
+- **Bounce a bus.** Right-click an aux track's header and choose **Bounce in Place** to render
+  everything playing into it, through its effects, onto a new audio track.
+- **Bounce and Replace.** Turns a track into an audio track playing its own render, with the
+  same name, mixer and routing; undo brings its instrument and effects back.
+
 ## 0.2.5
 
 - **Record straight into Session clips.** Right-click an empty clip slot and choose **Record
