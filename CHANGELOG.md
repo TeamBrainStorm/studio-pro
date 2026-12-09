@@ -1,5 +1,18 @@
 # What's new in Studio Pro
 
+## 0.2.5
+
+- **Record straight into Session clips.** Right-click an empty clip slot and choose **Record
+  into Slot**: an audio track records its input, an instrument track what you play. It
+  starts on the next bar and stops on the bar after you click the slot, or by itself after
+  the **Recording Length** you pick (1 to 16 bars), and the new clip then plays in a loop, so
+  you can layer a song part by part.
+- **Overdub notes.** Turn on **Overdub Notes** for a playing MIDI clip and everything you play
+  on its track is added to it, where you played it in the loop.
+- **Audio Units on a Mac.** The Audio Unit instruments and effects installed on your Mac,
+  Apple's own included, now appear in the Library and the mixer, with their own windows, crash
+  protection, automation, saved settings and tempo sync.
+
 ## 0.2.4
 
 - **Strings, a new instrument.** A modelled string you can bow, strike with a hammer or

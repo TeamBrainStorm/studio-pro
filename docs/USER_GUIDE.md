@@ -806,6 +806,24 @@ on the right, and **Stop All Clips** to stop. Turn on **Record to Arrangement** 
 performance as regions in the Arrangement. Right-click a region in the Arrangement and choose
 **Copy to Session Clip** to use it here.
 
+**Record straight into a slot.** Right-click an empty slot on an audio or software instrument
+track and choose **Record into Slot**. An audio track records its input (it's armed for you);
+an instrument track records what you play on your MIDI keyboard. While the song plays,
+recording starts at the next launch point (the next bar, unless you changed **Clip Launch
+Quantization**); while it's stopped, the song starts from the beginning of the bar the playhead
+is in, after the count-in if it's on. The slot turns red while it records. Click it (or
+right-click > **Stop Recording**) to stop at the next bar: the new clip starts playing in a loop
+right away, so you can keep layering parts on other tracks. **Recording Length** in the same
+menu makes recordings stop by themselves after 1, 2, 4, 8 or 16 bars (or **Until Stopped**, the
+usual). A clip playing on that track stops when the recording starts. Turn **Cycle** off first:
+it would loop the recording. One **Undo** takes the new clip away.
+
+**Add notes to a playing clip.** Right-click a MIDI clip and turn on **Overdub Notes**: while it
+plays, every note you play on its track is added where you played it in the loop and is heard
+from the next pass on, so you can build up a beat or a part a layer at a time. The clip gets a
+red outline while overdubbing. Turn it off in the same menu (stopping the clip turns it off
+too); **Undo** takes back what you added.
+
 Right-click a clip for more:
 
 - **Launch Mode**: **Toggle** (click to start, click again to stop), **Trigger** (clicking a
@@ -1507,7 +1525,7 @@ or a chord instrument. It delays the sound by 30 ms, which Studio Pro compensate
 automatically, so the track stays in time with the others. **Use Project Key** in its window
 sets Key and Scale to the project's key in one click.
 
-### VST3 and CLAP plug-ins
+### VST3, CLAP and Audio Unit plug-ins
 
 Install plug-ins with their own installers — they go into the standard folders, which Studio
 Pro scans automatically:
@@ -1521,6 +1539,15 @@ Pro scans automatically:
 If you keep plug-ins elsewhere, go to **Preferences > Plug-ins**, click **Add Folder…** and
 pick the folder. Click **Scan Now** after installing new plug-ins.
 
+**Audio Units (Mac).** Studio Pro also uses the Audio Unit instruments and effects installed on
+your Mac, including the ones that come with macOS (AUDelay, AUGraphicEQ, the DLS synth and
+others) and AUv3 units from the App Store. macOS keeps the list, so there is nothing to set
+up: they appear after a scan, in the Library under **Audio Unit Instruments** and **Audio Unit
+Effects**, and in the mixer's slot menu under **Audio Units**. They work like any other
+plug-in: crash protection, their own windows (or the generic one), automation, saved settings
+and tempo sync. A song that uses an Audio Unit opened on Windows or Linux, or on a Mac without
+that unit, keeps playing with the plug-in bypassed and a notice.
+
 Plug-ins then appear in the Library's **Plug-ins** tab, sorted into instruments and effects.
 To use one:
 
@@ -1530,7 +1557,7 @@ To use one:
 
 ![Smart Controls and a plug-in window](screenshots/smart-controls-and-plugin.png)
 
-Click the plug-in's insert slot to open its window (VST3 and CLAP). Plug-ins without their own
+Click the plug-in's insert slot to open its window (VST3, CLAP and Audio Units). Plug-ins without their own
 window get a generic editor with one slider per parameter. Knob moves you make in a plug-in's
 window can be undone and recorded as automation. The plug-in's
 settings are saved with your project.
